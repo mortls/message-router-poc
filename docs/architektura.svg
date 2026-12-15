@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Inteligentny router wiadomości</title>
+  <desc id="desc">Klient wysyła zgłoszenie do FastAPI. Ollama wybiera odbiorcę, a API przekazuje e-mail do Mailpit. Kontener ollama-model przygotowuje model przed startem API.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#365475"/>
+    </marker>
+    <style>
+      text { font-family: Arial, sans-serif; font-size: 19px; fill: #18334c }
+      .title { font-size: 34px; font-weight: bold }
+      .name { font-size: 23px; font-weight: bold }
+      .detail { fill: #415e76; font-size: 17px }
+      .tag { fill: #067565; font-size: 15px; font-weight: bold; letter-spacing: 2px }
+      .line { fill: none; stroke: #365475; stroke-width: 2; marker-end: url(#arrow) }
+      .return { stroke-dasharray: 7 5 }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="698" rx="14" fill="#f8fbfe" stroke="#dce6ee" stroke-width="2"/>
+  <text x="42" y="44" text-anchor="start" class="tag">ARCHITEKTURA SYSTEMU</text>
+  <text x="42" y="90" text-anchor="start" class="title">Inteligentny router wiadomości</text>
+  <rect x="293" y="123" width="869" height="542" rx="14" fill="#eff5fa" stroke="#c6d6e5" stroke-width="2"/>
+  <text x="321" y="158" text-anchor="start" class="tag">DOCKER COMPOSE</text>
+  <rect x="34" y="304" width="208" height="132" rx="14" fill="#fff" stroke="#bdcfdf" stroke-width="2"/>
+  <text x="138" y="343" text-anchor="middle" class="name">Klient HTTP</text>
+  <text x="138" y="378" text-anchor="middle" class="detail">Swagger UI / cURL</text>
+  <text x="138" y="407" text-anchor="middle" class="detail">email + message</text>
+  <rect x="351" y="265" width="280" height="210" rx="14" fill="#e8f1ff" stroke="#81acf1" stroke-width="2"/>
+  <text x="491" y="301" text-anchor="middle" class="tag">API  ·  PYTHON</text>
+  <text x="491" y="341" text-anchor="middle" class="name">FastAPI</text>
+  <text x="491" y="381" text-anchor="middle">Walidacja zgłoszenia</text>
+  <text x="491" y="412" text-anchor="middle">Agent i narzędzie</text>
+  <text x="491" y="442" text-anchor="middle">send_email</text>
+  <rect x="859" y="197" width="269" height="138" rx="14" fill="#f0ebff" stroke="#b09ae8" stroke-width="2"/>
+  <text x="993.5" y="236" text-anchor="middle" class="name">Ollama</text>
+  <text x="993.5" y="274" text-anchor="middle">Qwen3 4B Instruct</text>
+  <text x="993.5" y="306" text-anchor="middle" class="detail">Wybór odbiorcy</text>
+  <rect x="859" y="464" width="269" height="143" rx="14" fill="#def6ef" stroke="#67bca9" stroke-width="2"/>
+  <text x="993.5" y="506" text-anchor="middle" class="name">Mailpit</text>
+  <text x="993.5" y="544" text-anchor="middle">Skrzynka testowa</text>
+  <text x="993.5" y="577" text-anchor="middle" class="detail">Panel na porcie 8025</text>
+  <rect x="351" y="532" width="280" height="100" rx="14" fill="#fff" stroke="#bdcfdf" stroke-width="2"/>
+  <text x="491" y="569" text-anchor="middle" class="name">ollama-model</text>
+  <text x="491" y="604" text-anchor="middle" class="detail">Pobiera brakujące wagi</text>
+  <path class="line" d="M242 370 H350"/>
+  <text x="296" y="354" text-anchor="middle" class="detail">HTTP</text>
+  <text x="138" y="470" text-anchor="middle" class="detail">POST /api/v1/messages</text>
+  <text x="138" y="496" text-anchor="middle" class="detail">Port 18000</text>
+  <path class="line" d="M631 285 H683 V228 H858"/>
+  <text x="766" y="213" text-anchor="middle" class="detail">POST /api/chat</text>
+  <path class="line return" d="M859 315 H632"/>
+  <text x="744" y="302" text-anchor="middle" class="detail">Wywołanie funkcji</text>
+  <path class="line" d="M631 420 H681 V542 H858"/>
+  <text x="770" y="528" text-anchor="middle" class="detail">SMTP · 1025</text>
+  <path class="line return" d="M631 587 H710 V636 H1145 V386 H994 V336"/>
+  <text x="929" y="655" text-anchor="middle" class="detail">Przygotowanie przy starcie</text>
+</svg>

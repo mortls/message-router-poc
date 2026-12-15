@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Awaria drukarki w dziekanacie</title>
+  <desc id="desc">Sekwencja od wysłania żądania HTTP przez wywołanie send_email po potwierdzenie SMTP i odpowiedź HTTP 200.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#365475"/>
+    </marker>
+    <style>
+      text { font-family: Arial, sans-serif; font-size: 19px; fill: #18334c }
+      .title { font-size: 34px; font-weight: bold }
+      .name { font-size: 23px; font-weight: bold }
+      .detail { fill: #415e76; font-size: 17px }
+      .tag { fill: #067565; font-size: 15px; font-weight: bold; letter-spacing: 2px }
+      .line { fill: none; stroke: #365475; stroke-width: 2; marker-end: url(#arrow) }
+      .return { stroke-dasharray: 7 5 }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="758" rx="14" fill="#f8fbfe" stroke="#dce6ee" stroke-width="2"/>
+  <text x="42" y="44" text-anchor="start" class="tag">DIAGRAM SEKWENCJI UML</text>
+  <text x="42" y="90" text-anchor="start" class="title">Awaria drukarki w dziekanacie</text>
+  <rect x="50" y="126" width="204" height="62" rx="14" fill="#fff" stroke="#bdcfdf" stroke-width="2"/>
+  <text x="152" y="165" text-anchor="middle" class="name">Klient HTTP</text>
+  <path d="M152 188 V723" stroke="#90a7bb" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="376" y="126" width="204" height="62" rx="14" fill="#e8f1ff" stroke="#81acf1" stroke-width="2"/>
+  <text x="478" y="165" text-anchor="middle" class="name">API · Agent</text>
+  <path d="M478 188 V723" stroke="#90a7bb" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="702" y="126" width="204" height="62" rx="14" fill="#f0ebff" stroke="#b09ae8" stroke-width="2"/>
+  <text x="804" y="165" text-anchor="middle" class="name">Ollama</text>
+  <path d="M804 188 V506 M804 539 V549 M804 581 V592 M804 621 V723" stroke="#90a7bb" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="958" y="126" width="204" height="62" rx="14" fill="#def6ef" stroke="#67bca9" stroke-width="2"/>
+  <text x="1060" y="165" text-anchor="middle" class="name">Mailpit</text>
+  <path d="M1060 188 V723" stroke="#90a7bb" stroke-width="2" stroke-dasharray="6 6"/>
+  <path class="line" d="M152 260 H478"/>
+  <text x="315" y="247" text-anchor="middle" class="detail">POST /api/v1/messages</text>
+  <text x="315" y="287" text-anchor="middle" class="detail">„Nie działa drukarka w dziekanacie”</text>
+  <path class="line" d="M478 335 H804"/>
+  <text x="641" y="322" text-anchor="middle" class="detail">Treść i definicja send_email</text>
+  <path class="line return" d="M804 403 H478"/>
+  <text x="641" y="390" text-anchor="middle" class="detail">send_email(help-desk@example.com)</text>
+  <path class="line" d="M478 438 h68 v42 h-68"/>
+  <text x="562" y="463" text-anchor="start" class="detail">Sprawdzenie funkcji i odbiorcy</text>
+  <path class="line" d="M478 543 H1060"/>
+  <text x="769" y="530" text-anchor="middle" class="detail">SMTP · To: help-desk@example.com</text>
+  <text x="769" y="570" text-anchor="middle" class="detail">Reply-To: jan.nowak@example.com</text>
+  <path class="line return" d="M1060 626 H478"/>
+  <text x="769" y="613" text-anchor="middle" class="detail">250 OK · Wiadomość przyjęta</text>
+  <path class="line return" d="M478 685 H152"/>
+  <text x="315" y="672" text-anchor="middle" class="detail">HTTP 200 · help-desk@example.com</text>
+</svg>
